@@ -6,7 +6,9 @@ description: Signal-driven retained drawing output for Garnet renderers
 
 dependencies:
   garnet-graphics:
-    path: ../graphics
+    github: garnet-engine/graphics
+    branch: main
   garnet-signals:
-    path: ../signals
+    github: garnet-engine/signals
+    branch: main
 
