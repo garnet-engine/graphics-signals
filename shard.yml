@@ -1,0 +1,12 @@
+name: garnet-graphics-signals
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Signal-driven retained drawing output for Garnet renderers
+
+dependencies:
+  garnet-graphics:
+    path: ../graphics
+  garnet-signals:
+    path: ../signals
+
